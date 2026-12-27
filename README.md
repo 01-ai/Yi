@@ -49,7 +49,7 @@
 </p> 
 
 <p align="center">
-    💪 Learn at <a href="https://01-ai.github.io/"> Yi Tech Blog </a>
+    💪 Learn at Yi Tech Blog 
 </p> 
 
 <!-- DO NOT REMOVE ME -->
